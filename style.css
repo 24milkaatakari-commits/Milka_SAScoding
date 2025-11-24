@@ -1,0 +1,259 @@
+/* Custom Properties for Colors */
+:root {
+    --primary-blue: #0A66C2; /* Deep Blue - primary color */
+    --secondary-green: #38A3A5; /* Teal/Seafoam Green - secondary/accent color */
+    --light-blue: #D0E4FF; /* Very light blue for background contrast */
+    --text-color: #333;
+    --white: #ffffff;
+    --font-stack: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Base Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-stack);
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--white);
+}
+
+/* Typography */
+h1, h2 {
+    color: var(--primary-blue);
+    margin-bottom: 0.5em;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 2.5em;
+}
+
+h2 {
+    font-size: 2em;
+}
+
+p {
+    margin-bottom: 1em;
+}
+
+/* Header & Navigation */
+header {
+    background: var(--primary-blue);
+    color: var(--white);
+    padding: 1em 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: 800;
+    color: var(--secondary-green); /* Use green for logo contrast */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li a {
+    color: var(--white);
+    text-decoration: none;
+    padding: 0.5em 1em;
+    display: block;
+    transition: background 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}
+
+/* Sections */
+.content-section {
+    padding: 4em 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.alternate-bg {
+    background-color: var(--light-blue); /* Light blue background for contrast */
+}
+
+/* Hero Section */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6em 5%;
+    background: linear-gradient(135deg, var(--light-blue), var(--white));
+    gap: 30px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-image {
+    max-width: 450px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--secondary-green);
+    color: var(--white);
+    padding: 0.8em 2em;
+    text-decoration: none;
+    border-radius: 50px;
+    margin-top: 1.5em;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.cta-button:hover {
+    background-color: #2F8C8D; /* Darker green on hover */
+    transform: translateY(-2px);
+}
+
+/* Fact Box (About Section) */
+.fact-box {
+    background-color: var(--primary-blue);
+    color: var(--white);
+    padding: 1.5em;
+    border-radius: 8px;
+    margin-top: 2em;
+}
+
+/* Myth Section */
+.myth-image {
+    display: block;
+    max-width: 90%;
+    margin: 2em auto;
+    border-radius: 8px;
+}
+
+.myth-list {
+    margin-top: 2em;
+}
+
+.myth-item {
+    margin-bottom: 15px;
+    border-bottom: 1px solid rgba(10, 102, 194, 0.2);
+    padding-bottom: 10px;
+}
+
+.myth-toggle {
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    font-size: 1.1em;
+    color: var(--primary-blue);
+    padding: 10px 15px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    border-radius: 5px;
+}
+
+.myth-toggle:hover {
+    background-color: rgba(10, 102, 194, 0.1);
+}
+
+.myth-fact {
+    background-color: var(--white);
+    padding: 15px;
+    border-left: 5px solid var(--secondary-green);
+    margin-top: 10px;
+    border-radius: 0 5px 5px 0;
+    font-style: italic;
+    display: none; /* Initially hidden */
+}
+
+/* Support Section */
+.support-cards {
+    display: flex;
+    gap: 20px;
+    margin-top: 2em;
+}
+
+.card {
+    flex: 1;
+    background-color: var(--white);
+    border: 2px solid var(--secondary-green);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.card h3 {
+    color: var(--secondary-green);
+    border-bottom: 2px solid var(--light-blue);
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.card ul {
+    list-style: disc;
+    margin-left: 20px;
+}
+
+.call-to-action {
+    text-align: center;
+    margin-top: 3em;
+    font-size: 1.1em;
+    font-weight: 500;
+}
+
+.call-to-action a {
+    color: var(--primary-blue);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-blue);
+    color: var(--light-blue);
+    text-align: center;
+    padding: 1em 0;
+    font-size: 0.9em;
+}
+
+/* Media Queries for responsiveness */
+@media (max-width: 900px) {
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-image {
+        margin-top: 2em;
+        max-width: 100%;
+    }
+    .support-cards {
+        flex-direction: column;
+    }
+    nav ul {
+        display: none; /* Hide for smaller screens for simplicity */
+    }
+    header {
+        text-align: center;
+    }
+}
